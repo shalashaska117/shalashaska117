@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29",
-  "total": 59,
+  "updated": "2026-12-30",
+  "total": 60,
   "projects": [
     {
       "repository": "vprover/vampire",
       "name": "Vampire",
-      "merged": 28
+      "merged": 29
     },
     {
       "repository": "project-numina/kakeya-3d",
